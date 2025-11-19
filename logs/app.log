@@ -1,0 +1,118 @@
+{"level":30,"time":1763407642683,"pid":18988,"hostname":"Palina-Dolbik","msg":"Application started"}
+{"level":30,"time":1763407642683,"pid":18988,"hostname":"Palina-Dolbik","msg":"=== Processing Rectangles ==="}
+{"level":30,"time":1763407642684,"pid":18988,"hostname":"Palina-Dolbik","msg":"Successfully read 7 lines from D:\\Projects EHU\\DP1\\shapes-project\\data\\rectangles.txt"}
+{"level":30,"time":1763407642684,"pid":18988,"hostname":"Palina-Dolbik","msg":"Rectangle rect_1 created successfully"}
+{"level":30,"time":1763407642684,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763407642684,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763407642684,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763407642684,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763407642684,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Rectangle rect_2 created successfully"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Area: 25.00"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Perimeter: 20.00"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Square: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Rectangle rect_3 created successfully"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":40,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Line 4 skipped: Failed to create rectangle: Invalid number format: 2a"}
+{"level":40,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Line 5 skipped: Failed to create rectangle: Expected 12 coordinates for rectangle, got 6"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Rectangle rect_4 created successfully"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":40,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Line 7 skipped: Points do not form a valid rectangle"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"=== Processing Pyramids ==="}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Successfully read 6 lines from D:\\Projects EHU\\DP1\\shapes-project\\data\\pyramids.txt"}
+{"level":30,"time":1763407642685,"pid":18988,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_1 created successfully"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume: 26.67"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Surface Area: 59.08"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_2 created successfully"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume: 72.00"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Surface Area: 116.50"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_3 created successfully"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume: 21.33"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Surface Area: 52.49"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":40,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"Line 4 skipped: Failed to create pyramid: Invalid number format: 5a"}
+{"level":40,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"Line 5 skipped: Failed to create pyramid: Expected 15 coordinates for pyramid, got 9"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_4 created successfully"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume: 16.00"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Surface Area: 45.62"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763407642686,"pid":18988,"hostname":"Palina-Dolbik","msg":"Application finished"}
+{"level":30,"time":1763565024686,"pid":15064,"hostname":"Palina-Dolbik","msg":"Application started"}
+{"level":30,"time":1763565024686,"pid":15064,"hostname":"Palina-Dolbik","msg":"=== Processing Rectangles ==="}
+{"level":30,"time":1763565024695,"pid":15064,"hostname":"Palina-Dolbik","msg":"Successfully read 7 lines from D:\\Projects EHU\\DP1\\shapes-project\\data\\rectangles.txt"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"Rectangle rect_1 created successfully"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"Rectangle rect_2 created successfully"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Area: 25.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Perimeter: 20.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Square: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"Rectangle rect_3 created successfully"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":40,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"Line 4 skipped: Failed to create rectangle: Invalid number format: 2a"}
+{"level":40,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"Line 5 skipped: Failed to create rectangle: Expected 12 coordinates for rectangle, got 6"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"Rectangle rect_4 created successfully"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":40,"time":1763565024696,"pid":15064,"hostname":"Palina-Dolbik","msg":"Line 7 skipped: Points do not form a valid rectangle"}
+{"level":30,"time":1763565024697,"pid":15064,"hostname":"Palina-Dolbik","msg":"=== Processing Pyramids ==="}
+{"level":30,"time":1763565024705,"pid":15064,"hostname":"Palina-Dolbik","msg":"Successfully read 6 lines from D:\\Projects EHU\\DP1\\shapes-project\\data\\pyramids.txt"}
+{"level":30,"time":1763565024705,"pid":15064,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_1 created successfully"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume: 26.67"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Surface Area: 59.08"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_2 created successfully"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume: 72.00"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Surface Area: 116.50"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_3 created successfully"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume: 21.33"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Surface Area: 52.49"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":40,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"Line 4 skipped: Failed to create pyramid: Invalid number format: 5a"}
+{"level":40,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"Line 5 skipped: Failed to create pyramid: Expected 15 coordinates for pyramid, got 9"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_4 created successfully"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume: 16.00"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Surface Area: 45.62"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"Application finished"}

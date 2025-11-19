@@ -1,0 +1,1 @@
+{"version":3,"file":"PyramidFactory.d.ts","sourceRoot":"","sources":["../../src/factories/PyramidFactory.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAE,MAAM,wBAAwB,CAAC;AAKjD,qBAAa,cAAc;IAEzB,OAAO,CAAC,SAAS,CAAmB;IAGpC,OAAO,CAAC,SAAS,CAAa;;IAQvB,cAAc,CAAC,IAAI,EAAE,MAAM,EAAE,GAAG,OAAO;CAqC/C"}

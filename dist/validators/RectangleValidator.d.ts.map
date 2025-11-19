@@ -1,0 +1,1 @@
+{"version":3,"file":"RectangleValidator.d.ts","sourceRoot":"","sources":["../../src/validators/RectangleValidator.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,EAAE,MAAM,sBAAsB,CAAC;AAK7C,qBAAa,kBAAkB;IAEtB,iBAAiB,CAAC,IAAI,EAAE,MAAM,EAAE,GAAG,IAAI;IAavC,iBAAiB,CAAC,MAAM,EAAE,KAAK,EAAE,GAAG,OAAO;IAkBlD,OAAO,CAAC,uBAAuB;IASxB,QAAQ,CAAC,MAAM,EAAE,KAAK,EAAE,GAAG,OAAO;CAuB1C"}
