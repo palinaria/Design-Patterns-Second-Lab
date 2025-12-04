@@ -1,0 +1,1 @@
+{"version":3,"file":"IComparator.d.ts","sourceRoot":"","sources":["../../../src/patterns/comparator/IComparator.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,EAAE,MAAM,yBAAyB,CAAC;AAGhD,MAAM,WAAW,WAAW,CAAC,CAAC,SAAS,KAAK;IAC1C,OAAO,CAAC,CAAC,EAAE,CAAC,EAAE,CAAC,EAAE,CAAC,GAAG,MAAM,CAAC;CAC7B"}

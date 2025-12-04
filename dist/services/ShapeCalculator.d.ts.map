@@ -1,0 +1,1 @@
+{"version":3,"file":"ShapeCalculator.d.ts","sourceRoot":"","sources":["../../src/services/ShapeCalculator.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,EAAE,MAAM,sBAAsB,CAAC;AAS7C,qBAAa,eAAe;IAC1B,OAAO,CAAC,gBAAgB,CAA4C;IACpE,OAAO,CAAC,cAAc,CAAwC;IAEvD,aAAa,CAAC,KAAK,EAAE,KAAK,GAAG,MAAM;IAWnC,kBAAkB,CAAC,KAAK,EAAE,KAAK,GAAG,MAAM;IAQxC,eAAe,CAAC,KAAK,EAAE,KAAK,GAAG,MAAM;CAO7C"}

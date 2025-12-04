@@ -1,14 +1,14 @@
 export class InvalidDataException extends Error {
     constructor(message) {
-        super(message);
-        this.name = 'InvalidDataException';
+        super(message); // Вызов конструктора родительского класса Error с сообщением
+        this.name = 'InvalidDataException'; // Задаём имя ошибки
         Object.setPrototypeOf(this, InvalidDataException.prototype);
     }
 }
 export class ValidationException extends Error {
     constructor(message) {
         super(message);
-        this.name = 'ValidationException';
+        this.name = 'ValidationException'; // задаю имя
         Object.setPrototypeOf(this, ValidationException.prototype);
     }
 }

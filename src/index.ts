@@ -28,7 +28,7 @@ function processRectangles(): void {
   try {
     const lines = fileReader.readLines(rectangleFilePath); // Читаем все строки из файла
 
-    lines.forEach((line, index) => {                     // Обрабатываем каждую строку
+    lines.forEach((line, index) => {
       try {
         const data = fileReader.parseLineToArray(line);  // Преобразуем строку в массив координат
         const rectangle = rectangleFactory.createFromData(data); // Создаём объект Rectangle
@@ -99,9 +99,9 @@ function processPyramids(): void {
   }
 }
 
-// Главная функция приложения
+
 function main(): void {
-  logger.info('Application started'); // Лог запуска приложения
+  logger.info('Application started');
 
   try {
     processRectangles(); // Обработка прямоугольников
@@ -110,8 +110,8 @@ function main(): void {
     logger.error(`Application error: ${(error as Error).message}`);
   }
 
-  logger.info('Application finished'); // Лог завершения приложения
+  logger.info('Application finished');
 }
 
-// Запуск приложения
+
 main();

@@ -116,3 +116,765 @@
 {"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
 {"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
 {"level":30,"time":1763565024706,"pid":15064,"hostname":"Palina-Dolbik","msg":"Application finished"}
+{"level":30,"time":1763704830640,"pid":1108,"hostname":"Palina-Dolbik","msg":"Application started"}
+{"level":30,"time":1763704830641,"pid":1108,"hostname":"Palina-Dolbik","msg":"=== Processing Rectangles ==="}
+{"level":30,"time":1763704830650,"pid":1108,"hostname":"Palina-Dolbik","msg":"Successfully read 7 lines from D:\\Projects EHU\\DP1\\shapes-project\\data\\rectangles.txt"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"Rectangle rect_1 created successfully"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"Rectangle rect_2 created successfully"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Area: 25.00"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Perimeter: 20.00"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Square: true"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: true"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":30,"time":1763704830651,"pid":1108,"hostname":"Palina-Dolbik","msg":"Rectangle rect_3 created successfully"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":40,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"Line 4 skipped: Failed to create rectangle: Invalid number format: 2a"}
+{"level":40,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"Line 5 skipped: Failed to create rectangle: Expected 12 coordinates for rectangle, got 6"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"Rectangle rect_4 created successfully"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Area: 12.00"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Perimeter: 14.00"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Square: false"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Rhombus: false"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Trapezoid: true"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Is Convex: true"}
+{"level":40,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"Line 7 skipped: Points do not form a valid rectangle"}
+{"level":30,"time":1763704830652,"pid":1108,"hostname":"Palina-Dolbik","msg":"=== Processing Pyramids ==="}
+{"level":30,"time":1763704830662,"pid":1108,"hostname":"Palina-Dolbik","msg":"Successfully read 6 lines from D:\\Projects EHU\\DP1\\shapes-project\\data\\pyramids.txt"}
+{"level":30,"time":1763704830662,"pid":1108,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_1 created successfully"}
+{"level":30,"time":1763704830662,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume: 26.67"}
+{"level":30,"time":1763704830662,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Surface Area: 59.08"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_2 created successfully"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume: 72.00"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Surface Area: 116.50"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_3 created successfully"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume: 21.33"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Surface Area: 52.49"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":40,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"Line 4 skipped: Failed to create pyramid: Invalid number format: 5a"}
+{"level":40,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"Line 5 skipped: Failed to create pyramid: Expected 15 coordinates for pyramid, got 9"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"Pyramid pyramid_4 created successfully"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume: 16.00"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Surface Area: 45.62"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Base on coordinate plane: true"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"  Volume ratio (plane z=0): upper=0.00, lower=1.00"}
+{"level":30,"time":1763704830663,"pid":1108,"hostname":"Palina-Dolbik","msg":"Application finished"}
+{"level":30,"time":1764765716319,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764765716320,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716320,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716320,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765716322,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716322,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716322,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765716322,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764765716323,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716323,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716323,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765716323,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764765716323,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764765716323,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764765716323,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765716324,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764765716324,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764765716324,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764765716324,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716324,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716324,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765716324,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764765716325,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716325,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716325,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765716326,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716326,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716326,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765716326,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716326,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716335,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765716335,"pid":3751,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765716335,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765716335,"pid":3751,"hostname":"787253b86d33","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764765735935,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764765735935,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r3. Пересчет метрик."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect C (ID: r3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Фигура Rect C (ID: r3) добавлена."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: p1. Пересчет метрик."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Pyramid A (ID: p1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764765735936,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Фигура Pyramid A (ID: p1) добавлена."}
+{"level":30,"time":1764765735940,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765735942,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765735943,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765735943,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765735944,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765735945,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765735945,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764765735946,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764765735946,"pid":3992,"hostname":"787253b86d33","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764765736038,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764765736039,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736039,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736039,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765736041,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736042,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736042,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765736042,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764765736042,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736042,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736042,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765736042,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765736043,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764765736045,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736045,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736045,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765736045,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736045,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736045,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765736045,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736046,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736046,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764765736046,"pid":3972,"hostname":"787253b86d33","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764765736046,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764765736046,"pid":3972,"hostname":"787253b86d33","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764843210125,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764843210125,"pid":22780,"hostname":"Palina-Dolbik","msg":"=== НАЧАЛО ДЕМОНСТРАЦИИ TASK II ==="}
+{"level":30,"time":1764843210125,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n1. REPOSITORY PATTERN - Добавление фигур"}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник A (ID: rect-1) добавлена."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-2. Пересчет метрик."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник B (ID: rect-2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник B (ID: rect-2) добавлена."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-3. Пересчет метрик."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник C (ID: rect-3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник C (ID: rect-3) добавлена."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: pyr-1. Пересчет метрик."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Пирамида A (ID: pyr-1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Пирамида A (ID: pyr-1) добавлена."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n2. SINGLETON + OBSERVER PATTERN - Проверка Warehouse"}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Метрики rect-1: Площадь = 12.00, Периметр = 14.00"}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Метрики pyr-1: Объем = 12.00"}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n3. OBSERVER PATTERN - Имитация изменения параметра фигуры"}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764843210126,"pid":22780,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Метрики rect-1 после \"изменения\": Площадь = 12.00 (время обновления: 13:13:30)"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n4. SPECIFICATION PATTERN - Поиск по ID"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Найдено фигур по ID 'rect-2': 1 (Прямоугольник B)"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n5. SPECIFICATION PATTERN - Поиск в первом квадранте"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Найдено фигур в первом квадранте: 3"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Пирамида A"}
+{"level":30,"time":1764843210151,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n6. SPECIFICATION PATTERN - Поиск по диапазону площади (10-15)"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Найдено фигур с площадью 10-15: 3"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: площадь = 12.00"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: площадь = 15.00"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: площадь = 12.00"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n7. SPECIFICATION PATTERN - Комбинирование (Первый квадрант И площадь 10-15)"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Найдено фигур: 2"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n8. COMPARATOR PATTERN - Сортировка по ID"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Отсортировано по ID:"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - pyr-1: Пирамида A"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - rect-1: Прямоугольник A"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - rect-2: Прямоугольник B"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - rect-3: Прямоугольник C"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n9. COMPARATOR PATTERN - Сортировка по площади"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Отсортировано по площади:"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: площадь = 12.00"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: площадь = 12.00"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: площадь = 15.00"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"     - Пирамида A: площадь = 34.63"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n10. REPOSITORY PATTERN - Удаление фигуры"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Фигур до удаления: 4"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID rect-3 удалена."}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"   Фигур после удаления: 3"}
+{"level":30,"time":1764843210152,"pid":22780,"hostname":"Palina-Dolbik","msg":"\n=== ДЕМОНСТРАЦИЯ ЗАВЕРШЕНА ==="}
+{"level":30,"time":1764843236409,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764843236409,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764843236410,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236410,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236410,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236412,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236412,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236412,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236412,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764843236414,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236414,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236414,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236414,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764843236414,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764843236414,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764843236414,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843236415,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764843236415,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764843236415,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764843236415,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236415,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236415,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236415,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764843236416,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236416,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236416,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236416,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236417,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236417,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236417,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236417,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236442,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236442,"pid":17384,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236442,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236443,"pid":17384,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r3. Пересчет метрик."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect C (ID: r3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect C (ID: r3) добавлена."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: p1. Пересчет метрик."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Pyramid A (ID: p1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764843236410,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Pyramid A (ID: p1) добавлена."}
+{"level":30,"time":1764843236417,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843236419,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843236420,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843236421,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843236421,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843236422,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764843236423,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764843236423,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764843236424,"pid":16232,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"=== НАЧАЛО ДЕМОНСТРАЦИИ TASK II ==="}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n1. REPOSITORY PATTERN - Добавление фигур"}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник A (ID: rect-1) добавлена."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-2. Пересчет метрик."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник B (ID: rect-2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник B (ID: rect-2) добавлена."}
+{"level":30,"time":1764858718177,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-3. Пересчет метрик."}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник C (ID: rect-3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник C (ID: rect-3) добавлена."}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: pyr-1. Пересчет метрик."}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Пирамида A (ID: pyr-1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Пирамида A (ID: pyr-1) добавлена."}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n2. SINGLETON + OBSERVER PATTERN - Проверка Warehouse"}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Метрики rect-1: Площадь = 12.00, Периметр = 14.00"}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Метрики pyr-1: Объем = 12.00"}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n3. OBSERVER PATTERN - Имитация изменения параметра фигуры"}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858718178,"pid":30216,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Метрики rect-1 после \"изменения\": Площадь = 12.00 (время обновления: 17:31:58)"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n4. SPECIFICATION PATTERN - Поиск по ID"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Найдено фигур по ID 'rect-2': 1 (Прямоугольник B)"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n5. SPECIFICATION PATTERN - Поиск в первом квадранте"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Найдено фигур в первом квадранте: 3"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Пирамида A"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n6. SPECIFICATION PATTERN - Поиск по диапазону площади (10-15)"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Найдено фигур с площадью 10-15: 3"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: площадь = 12.00"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: площадь = 15.00"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: площадь = 12.00"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n7. SPECIFICATION PATTERN - Комбинирование (Первый квадрант И площадь 10-15)"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Найдено фигур: 2"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n8. COMPARATOR PATTERN - Сортировка по ID"}
+{"level":30,"time":1764858718196,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Отсортировано по ID:"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - pyr-1: Пирамида A"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - rect-1: Прямоугольник A"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - rect-2: Прямоугольник B"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - rect-3: Прямоугольник C"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n9. COMPARATOR PATTERN - Сортировка по площади"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Отсортировано по площади:"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: площадь = 12.00"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: площадь = 12.00"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: площадь = 15.00"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"     - Пирамида A: площадь = 34.63"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n10. REPOSITORY PATTERN - Удаление фигуры"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Фигур до удаления: 4"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID rect-3 удалена."}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"   Фигур после удаления: 3"}
+{"level":30,"time":1764858718197,"pid":30216,"hostname":"Palina-Dolbik","msg":"\n=== ДЕМОНСТРАЦИЯ ЗАВЕРШЕНА ==="}
+{"level":30,"time":1764858866769,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"=== НАЧАЛО ДЕМОНСТРАЦИИ TASK II ==="}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n1. REPOSITORY PATTERN - Добавление фигур"}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник A (ID: rect-1) добавлена."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-2. Пересчет метрик."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник B (ID: rect-2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник B (ID: rect-2) добавлена."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-3. Пересчет метрик."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник C (ID: rect-3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник C (ID: rect-3) добавлена."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: pyr-1. Пересчет метрик."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Пирамида A (ID: pyr-1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Пирамида A (ID: pyr-1) добавлена."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n2. SINGLETON + OBSERVER PATTERN - Проверка Warehouse"}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Метрики rect-1: Площадь = 12.00, Периметр = 14.00"}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Метрики pyr-1: Объем = 12.00"}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n3. OBSERVER PATTERN - Имитация изменения параметра фигуры"}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858866770,"pid":13640,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Метрики rect-1 после \"изменения\": Площадь = 12.00 (время обновления: 17:34:26)"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n4. SPECIFICATION PATTERN - Поиск по ID"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Найдено фигур по ID 'rect-2': 1 (Прямоугольник B)"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n5. SPECIFICATION PATTERN - Поиск в первом квадранте"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Найдено фигур в первом квадранте: 3"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Пирамида A"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n6. SPECIFICATION PATTERN - Поиск по диапазону площади (10-15)"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Найдено фигур с площадью 10-15: 3"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: площадь = 12.00"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: площадь = 15.00"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: площадь = 12.00"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n7. SPECIFICATION PATTERN - Комбинирование (Первый квадрант И площадь 10-15)"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Найдено фигур: 2"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n8. COMPARATOR PATTERN - Сортировка по ID"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Отсортировано по ID:"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - pyr-1: Пирамида A"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - rect-1: Прямоугольник A"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - rect-2: Прямоугольник B"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - rect-3: Прямоугольник C"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n9. COMPARATOR PATTERN - Сортировка по площади"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Отсортировано по площади:"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: площадь = 12.00"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: площадь = 12.00"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: площадь = 15.00"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"     - Пирамида A: площадь = 34.63"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n10. REPOSITORY PATTERN - Удаление фигуры"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Фигур до удаления: 4"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID rect-3 удалена."}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"   Фигур после удаления: 3"}
+{"level":30,"time":1764858866787,"pid":13640,"hostname":"Palina-Dolbik","msg":"\n=== ДЕМОНСТРАЦИЯ ЗАВЕРШЕНА ==="}
+{"level":30,"time":1764858908979,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"=== START OF DEMO TASK II ==="}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n1. REPOSITORY PATTERN - Adding shapes"}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник A (ID: rect-1) добавлена."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-2. Пересчет метрик."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник B (ID: rect-2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник B (ID: rect-2) добавлена."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-3. Пересчет метрик."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник C (ID: rect-3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник C (ID: rect-3) добавлена."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: pyr-1. Пересчет метрик."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Пирамида A (ID: pyr-1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Пирамида A (ID: pyr-1) добавлена."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n2. SINGLETON + OBSERVER PATTERN - Checking Warehouse"}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Metrics rect-1: Area = 12.00, Perimeter = 14.00"}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Metrics pyr-1: Volume = 12.00"}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n3. OBSERVER PATTERN - Simulating parameter change"}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858908980,"pid":27464,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858908997,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Metrics rect-1 after \"change\": Area = 12.00 (updated at: 17:35:08)"}
+{"level":30,"time":1764858908997,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n4. SPECIFICATION PATTERN - Search by ID"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Found shapes with ID 'rect-2': 1 (Прямоугольник B)"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n5. SPECIFICATION PATTERN - Search in the first quadrant"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Found shapes in the first quadrant: 3"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Пирамида A"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n6. SPECIFICATION PATTERN - Search by area range (10-15)"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Found shapes with area 10-15: 3"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: area = 12.00"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: area = 15.00"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: area = 12.00"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n7. SPECIFICATION PATTERN - Combined (First quadrant AND area 10-15)"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Found shapes: 2"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n8. COMPARATOR PATTERN - Sorting by ID"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Sorted by ID:"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - pyr-1: Пирамида A"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - rect-1: Прямоугольник A"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - rect-2: Прямоугольник B"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - rect-3: Прямоугольник C"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n9. COMPARATOR PATTERN - Sorting by area"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Sorted by area:"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: area = 12.00"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: area = 12.00"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: area = 15.00"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"     - Пирамида A: area = 34.63"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n10. REPOSITORY PATTERN - Removing shape"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Shapes before removal: 4"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID rect-3 удалена."}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"   Shapes after removal: 3"}
+{"level":30,"time":1764858908998,"pid":27464,"hostname":"Palina-Dolbik","msg":"\n=== DEMO FINISHED ==="}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"=== START OF DEMO TASK II ==="}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n1. REPOSITORY PATTERN - Adding shapes"}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник A (ID: rect-1) добавлена."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-2. Пересчет метрик."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник B (ID: rect-2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник B (ID: rect-2) добавлена."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-3. Пересчет метрик."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник C (ID: rect-3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник C (ID: rect-3) добавлена."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: pyr-1. Пересчет метрик."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Пирамида A (ID: pyr-1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Пирамида A (ID: pyr-1) добавлена."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n2. SINGLETON + OBSERVER PATTERN - Checking Warehouse"}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Metrics rect-1: Area = 12.00, Perimeter = 14.00"}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Metrics pyr-1: Volume = 12.00"}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n3. OBSERVER PATTERN - Simulating parameter change"}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764858983124,"pid":29424,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764858983140,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Metrics rect-1 after \"change\": Area = 12.00 (updated at: 17:36:23)"}
+{"level":30,"time":1764858983140,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n4. SPECIFICATION PATTERN - Search by ID"}
+{"level":30,"time":1764858983140,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Found shapes with ID 'rect-2': 1 (Прямоугольник B)"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n5. SPECIFICATION PATTERN - Search in the first quadrant"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Found shapes in the first quadrant: 3"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Пирамида A"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n6. SPECIFICATION PATTERN - Search by area range (10-15)"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Found shapes with area 10-15: 3"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: area = 12.00"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: area = 15.00"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: area = 12.00"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n7. SPECIFICATION PATTERN - Combined (First quadrant AND area 10-15)"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Found shapes: 2"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n8. COMPARATOR PATTERN - Sorting by ID"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Sorted by ID:"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - pyr-1: Пирамида A"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - rect-1: Прямоугольник A"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - rect-2: Прямоугольник B"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - rect-3: Прямоугольник C"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n9. COMPARATOR PATTERN - Sorting by area"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Sorted by area:"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: area = 12.00"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: area = 12.00"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: area = 15.00"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"     - Пирамида A: area = 34.63"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n10. REPOSITORY PATTERN - Removing shape"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Shapes before removal: 4"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID rect-3 удалена."}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"   Shapes after removal: 3"}
+{"level":30,"time":1764858983141,"pid":29424,"hostname":"Palina-Dolbik","msg":"\n=== DEMO FINISHED ==="}
+{"level":30,"time":1764859107508,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764859107509,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107509,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107509,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107511,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107511,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107511,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107511,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764859107512,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107512,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107512,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107512,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764859107512,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764859107512,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764859107512,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764859107513,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764859107513,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764859107513,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764859107513,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107513,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107513,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107513,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764859107515,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107515,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107515,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107516,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107516,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107517,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107517,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107517,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107518,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107518,"pid":20840,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107518,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107518,"pid":20840,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764859107587,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r3. Пересчет метрик."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect C (ID: r3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect C (ID: r3) добавлена."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: p1. Пересчет метрик."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Pyramid A (ID: p1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764859107588,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Pyramid A (ID: p1) добавлена."}
+{"level":30,"time":1764859107601,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764859107604,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764859107605,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764859107606,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764859107607,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764859107608,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764859107610,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764859107611,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764859107612,"pid":12312,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764879690592,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764879690592,"pid":29452,"hostname":"Palina-Dolbik","msg":"=== START OF DEMO TASK II ==="}
+{"level":30,"time":1764879690592,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n1. REPOSITORY PATTERN - Adding shapes"}
+{"level":30,"time":1764879690592,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764879690592,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764879690592,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник A (ID: rect-1) добавлена."}
+{"level":30,"time":1764879690592,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-2. Пересчет метрик."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник B (ID: rect-2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник B (ID: rect-2) добавлена."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-3. Пересчет метрик."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник C (ID: rect-3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Прямоугольник C (ID: rect-3) добавлена."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: pyr-1. Пересчет метрик."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Пирамида A (ID: pyr-1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Пирамида A (ID: pyr-1) добавлена."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n2. SINGLETON + OBSERVER PATTERN - Checking Warehouse"}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Metrics rect-1: Area = 12.00, Perimeter = 14.00"}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Metrics pyr-1: Volume = 12.00"}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n3. OBSERVER PATTERN - Simulating parameter change"}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: rect-1. Пересчет метрик."}
+{"level":30,"time":1764879690593,"pid":29452,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Прямоугольник A (ID: rect-1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Metrics rect-1 after \"change\": Area = 12.00 (updated at: 23:21:30)"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n4. SPECIFICATION PATTERN - Search by ID"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Found shapes with ID 'rect-2': 1 (Прямоугольник B)"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n5. SPECIFICATION PATTERN - Search in the first quadrant"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Found shapes in the first quadrant: 3"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Пирамида A"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n6. SPECIFICATION PATTERN - Search by area range (10-15)"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Found shapes with area 10-15: 3"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: area = 12.00"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: area = 15.00"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: area = 12.00"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n7. SPECIFICATION PATTERN - Combined (First quadrant AND area 10-15)"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Found shapes: 2"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n8. COMPARATOR PATTERN - Sorting by ID"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Sorted by ID:"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - pyr-1: Пирамида A"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - rect-1: Прямоугольник A"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - rect-2: Прямоугольник B"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - rect-3: Прямоугольник C"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n9. COMPARATOR PATTERN - Sorting by area"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Sorted by area:"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник A: area = 12.00"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник C: area = 12.00"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Прямоугольник B: area = 15.00"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"     - Пирамида A: area = 34.63"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n10. REPOSITORY PATTERN - Removing shape"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Shapes before removal: 4"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID rect-3 удалена."}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"   Shapes after removal: 3"}
+{"level":30,"time":1764879690613,"pid":29452,"hostname":"Palina-Dolbik","msg":"\n=== DEMO FINISHED ==="}
+{"level":30,"time":1764879716046,"pid":20652,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764879716047,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r3. Пересчет метрик."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect C (ID: r3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect C (ID: r3) добавлена."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: p1. Пересчет метрик."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Pyramid A (ID: p1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764879716048,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Pyramid A (ID: p1) добавлена."}
+{"level":30,"time":1764879716054,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879716056,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879716057,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879716058,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879716058,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879716059,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764879716061,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764879716062,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764879716063,"pid":3728,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880044039,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764880044040,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r3. Пересчет метрик."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect C (ID: r3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect C (ID: r3) добавлена."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: p1. Пересчет метрик."}
+{"level":30,"time":1764880044041,"pid":18096,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Pyramid A (ID: p1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764880044042,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Pyramid A (ID: p1) добавлена."}
+{"level":30,"time":1764880044052,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880044056,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880044057,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880044058,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880044059,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880044060,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880044060,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880044061,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880044062,"pid":18096,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880044272,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764880044273,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044273,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044273,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044274,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044274,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044274,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044274,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764880044275,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044275,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044275,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044275,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764880044275,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764880044275,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764880044275,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880044276,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764880044276,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764880044276,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764880044276,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044276,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044276,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044276,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880044277,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044277,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044277,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880044278,"pid":30588,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764880125065,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r3. Пересчет метрик."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect C (ID: r3) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect C (ID: r3) добавлена."}
+{"level":30,"time":1764880125066,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: p1. Пересчет метрик."}
+{"level":30,"time":1764880125067,"pid":11860,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Pyramid A (ID: p1) обновлены. Площадь: 34.63."}
+{"level":30,"time":1764880125067,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Pyramid A (ID: p1) добавлена."}
+{"level":30,"time":1764880125077,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880125085,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880125086,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880125088,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880125089,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880125090,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880125091,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880125093,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880125094,"pid":11860,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880125094,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Инициализация единственного экземпляра (Singleton)."}
+{"level":30,"time":1764880125095,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125096,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125096,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125100,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125100,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125100,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125100,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}
+{"level":30,"time":1764880125101,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125102,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125102,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125102,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764880125102,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764880125102,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764880125102,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Поиск фигур по спецификации."}
+{"level":30,"time":1764880125103,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r2. Пересчет метрик."}
+{"level":30,"time":1764880125103,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect B (ID: r2) обновлены. Площадь: 15.00."}
+{"level":30,"time":1764880125103,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect B (ID: r2) добавлена."}
+{"level":30,"time":1764880125103,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125103,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125103,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125103,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Сортировка фигур по компаратору."}
+{"level":30,"time":1764880125132,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125132,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125132,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125134,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125134,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125134,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125134,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125134,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125135,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Получено уведомление об изменении фигуры ID: r1. Пересчет метрик."}
+{"level":30,"time":1764880125135,"pid":18964,"hostname":"Palina-Dolbik","msg":"Warehouse: Метрики для Rect A (ID: r1) обновлены. Площадь: 12.00."}
+{"level":30,"time":1764880125135,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура Rect A (ID: r1) добавлена."}
+{"level":30,"time":1764880125136,"pid":18964,"hostname":"Palina-Dolbik","msg":"Repository: Фигура с ID r1 удалена."}

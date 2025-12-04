@@ -1,0 +1,1 @@
+{"version":3,"file":"ByFirstQuadrantSpecification.d.ts","sourceRoot":"","sources":["../../../src/patterns/specification/ByFirstQuadrantSpecification.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,iBAAiB,EAAE,MAAM,wBAAwB,CAAC;AAC3D,OAAO,EAAE,KAAK,EAAE,MAAM,yBAAyB,CAAC;AAGhD;;;;GAIG;AACH,qBAAa,4BAA6B,SAAQ,iBAAiB,CAAC,KAAK,CAAC;IAExE;;OAEG;IACI,aAAa,CAAC,IAAI,EAAE,KAAK,GAAG,OAAO;CAW3C"}

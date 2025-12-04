@@ -1,1 +1,1 @@
-{"version":3,"file":"Shape.d.ts","sourceRoot":"","sources":["../../src/entities/Shape.ts"],"names":[],"mappings":"AAAA,8BAAsB,KAAK;aAEP,EAAE,EAAE,MAAM;aACV,IAAI,EAAE,MAAM;gBADZ,EAAE,EAAE,MAAM,EACV,IAAI,EAAE,MAAM;CAE/B"}
+{"version":3,"file":"Shape.d.ts","sourceRoot":"","sources":["../../src/entities/Shape.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,eAAe,EAAE,MAAM,sBAAsB,CAAC;AAGvD,8BAAsB,KAAK;aAEP,EAAE,EAAE,MAAM;aACV,IAAI,EAAE,MAAM;gBADZ,EAAE,EAAE,MAAM,EACV,IAAI,EAAE,MAAM;IAI9B,OAAO,CAAC,iBAAiB,CAAgC;IAGlD,oBAAoB,CAAC,OAAO,EAAE,eAAe,GAAG,IAAI;IAIpD,eAAe,IAAI,IAAI;CAG/B"}

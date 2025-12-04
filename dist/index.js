@@ -85,9 +85,8 @@ function processPyramids() {
         logger.error(`Failed to process pyramids: ${error.message}`);
     }
 }
-// Главная функция приложения
 function main() {
-    logger.info('Application started'); // Лог запуска приложения
+    logger.info('Application started');
     try {
         processRectangles(); // Обработка прямоугольников
         processPyramids(); // Обработка пирамид
@@ -95,8 +94,7 @@ function main() {
     catch (error) {
         logger.error(`Application error: ${error.message}`);
     }
-    logger.info('Application finished'); // Лог завершения приложения
+    logger.info('Application finished');
 }
-// Запуск приложения
 main();
 //# sourceMappingURL=index.js.map

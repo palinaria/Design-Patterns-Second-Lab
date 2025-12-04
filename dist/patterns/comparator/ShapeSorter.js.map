@@ -1,0 +1,1 @@
+{"version":3,"file":"ShapeSorter.js","sourceRoot":"","sources":["../../../src/patterns/comparator/ShapeSorter.ts"],"names":[],"mappings":"AAGA,sDAAsD;AAEtD,MAAM,OAAO,WAAW;IACf,MAAM,CAAC,IAAI,CAAC,MAAe,EAAE,UAA8B;QAChE,oDAAoD;QACpD,OAAO,CAAC,GAAG,MAAM,CAAC,CAAC,IAAI,CAAC,CAAC,CAAC,EAAE,CAAC,EAAE,EAAE,CAAC,UAAU,CAAC,OAAO,CAAC,CAAC,EAAE,CAAC,CAAC,CAAC,CAAC;IAC9D,CAAC;CACF"}

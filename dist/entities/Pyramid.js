@@ -19,5 +19,13 @@ export class Pyramid extends Shape {
     getApex() {
         return this.apex;
     }
+    /**
+     * @method getPoints
+     * @description Реализация IShapeWithPoints. Возвращает массив всех точек пирамиды (основание + вершина).
+     * @returns {Point[]} Массив точек.
+     */
+    getPoints() {
+        return [...this.getBasePoints(), this.getApex()];
+    }
 }
 //# sourceMappingURL=Pyramid.js.map

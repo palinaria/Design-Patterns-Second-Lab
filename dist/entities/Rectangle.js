@@ -11,6 +11,11 @@ export class Rectangle extends Shape {
         this.p3 = p3;
         this.p4 = p4;
     }
+    /**
+     * @method getPoints
+     * @description Реализация IShapeWithPoints. Возвращает массив точек прямоугольника.
+     * @returns {Point[]} Массив точек.
+     */
     getPoints() {
         return [this.p1, this.p2, this.p3, this.p4];
     }

@@ -1,7 +1,9 @@
 import { Shape } from './Shape.js';
+import { IShapeWithPoints } from './IShapeWithPoints.js';
 import { Point } from './Point.js';
 
-export class Pyramid extends Shape {
+
+export class Pyramid extends Shape implements IShapeWithPoints {
   constructor(
     id: string,
     name: string,
@@ -20,5 +22,14 @@ export class Pyramid extends Shape {
 
   public getApex(): Point {
     return this.apex;
+  }
+
+  /**
+   * @method getPoints
+   * @description Реализация IShapeWithPoints. Возвращает массив всех точек пирамиды (основание + вершина).
+   * @returns {Point[]} Массив точек.
+   */
+  public getPoints(): Point[] {
+    return [...this.getBasePoints(), this.getApex()];
   }
 }
